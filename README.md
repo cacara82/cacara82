@@ -11,7 +11,7 @@
 &nbsp;
 
 <div align="center">
-  <img src="https://spotify-badge-fz8z.vercel.app/api/now-playing.svg" width="540" height="52"/>
+  [![Spotify](https://website-rho-ten-99zsi3ywfl.vercel.app/)](https://open.spotify.com/user/goldgamer82)
 </div>
 
 &nbsp;
