@@ -11,7 +11,7 @@
 &nbsp;
 
 <div align="center">
-  [![Spotify](https://website-rho-ten-99zsi3ywfl.vercel.app/)](https://open.spotify.com/user/goldgamer82)
+  <img src="https://website-rho-ten-99zsi3ywfl.vercel.app/" alt="What I'm listening to" width="420" />
 </div>
 
 &nbsp;
