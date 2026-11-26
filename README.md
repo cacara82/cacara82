@@ -11,7 +11,7 @@
 &nbsp;
 
 <div align="center">
-  <img src="https://website-rho-ten-99zsi3ywfl.vercel.app/" alt="What I'm listening to" width="420" />
+  <img src="https://spotify-badge-v2.vercel.app/" alt="Spotify Badge" width="420" />
 </div>
 
 &nbsp;
