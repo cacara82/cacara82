@@ -14,6 +14,10 @@
   <img src="https://spotify-badge-v2.vercel.app/" alt="Spotify Badge" width="420" />
 </div>
 
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
+</div>
+
 &nbsp;
 
 ## :gear: Technologies and languages
