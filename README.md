@@ -14,7 +14,7 @@
 &nbsp;
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=cacara82&label=Visitors&color=blue&style=default" alt="Visitor badge"/>
+  <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fcacara82"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fcacara82&countColor=%23263759" /></a>
 </div>
 
 &nbsp;
