@@ -1,11 +1,6 @@
 <div align="center">
-  <img src="https://github.com/cacara82/cacara82/blob/43013eaabe31563f23036ceaeff2d68bfbc607c7/files/github-banner.png" alt="Profile Intro" title="Hello! I'm Carlos :)"/>
-</div>
-
-&nbsp;
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=cacara82&label=Visitors&color=blue&style=flat" alt="Visitor badge"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=donut&langs_count=5&theme=dark_github" alt="Languages Badge"
 </div>
 
 &nbsp;
@@ -17,7 +12,7 @@
 &nbsp;
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
+  <img src="https://komarev.com/ghpvc/?username=cacara82&label=Visitors&color=blue&style=flat" alt="Visitor badge"/>
 </div>
 
 <!--
