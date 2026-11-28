@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=donut&langs_count=5&theme=dark_github" alt="Languages Badge"
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=5&theme=dark_github" alt="Languages Badge">
 </div>
 
 &nbsp;
