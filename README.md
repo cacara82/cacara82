@@ -14,36 +14,10 @@
   <img src="https://spotify-badge-v2.vercel.app/" alt="Spotify Badge" width="420" />
 </div>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
-</div>
-
 &nbsp;
 
-## :gear: Technologies and languages
-[![Technologies](https://skillicons.dev/icons?i=html,css,js,angular,react,vite,php,laravel,java,py,mysql,mongodb,r)](#)
-- Frontend & backend
-- Spanish / Catalan / English
-
-## :writing_hand: Other skills & stuff
-[![Skills](https://skillicons.dev/icons?i=ps,pr,ae,ai,git,docker,linux,powershell)](#)
-- Bioinformatics :dna:
-- I studied audiovisual edition
-
-## :zap: Learn more about me
-- :video_game: I am passionate about audiovisual projects, videogames and sports
-- :notes: Music & relaxing
-- :pencil: I'm currently working as a Biostatistics Technician at the <a href="https://www.isglobal.org/ca/">Barcelona Institute for Global Health (ISGlobal)</a>
-- :star: I'm also in charge of the web development of <a href="https://innovate-pro-bono.vercel.app/">Innovate Pro-Bono</a> as a freelance
-
-## :globe_with_meridians: Let's connect!
 <div align="center">
-    <a href="mailto:cacara890@gmail.com" target="_blank"><img src="files/mail_icon.png" width="35" height="35" /></a>
-    <a href="https://www.linkedin.com/in/carlos-carvajal-ramos-709290213/" target="_blank"><img src="files/linkedin_icon.png" width="35" height="35" /></a>
-    <a href="https://gitlab.com/cacara82/" target="_blank"><img src="files/gitlab_icon.png" width="35" height="35" /></a>
-</div>
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer&reversal=true" />
+  <img src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
 </div>
 
 <!--
