@@ -8,7 +8,7 @@
 &nbsp;
 
 <div align="center">
-  <a href="https://open.spotify.com/user/goldgamer82?si=8d2dd714da5549c9"><img src="https://spotify-badge-v2.vercel.app/" alt="Spotify Badge" width="420" /></a>
+  <a href="https://open.spotify.com/user/goldgamer82?si=8d2dd714da5549c9"><img src="https://spotify-badge-v2.vercel.app/?width=600" alt="Spotify Badge" /></a>
 </div>
 
 &nbsp;
