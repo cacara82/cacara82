@@ -1,7 +1,7 @@
 &nbsp;
 
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&show_icons=true&include_all_commits=true&theme=dark_github" alt="Stats Badge">
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&custom_title=cacara82%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github" alt="Stats Badge">
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=8&hide_values=true&theme=dark_github" height="195" alt="Languages Badge">
 </div>
 
