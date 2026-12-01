@@ -28,6 +28,8 @@ _Links point to the associated GitHub repositories, where applicable_
 <div align="center">
   <a href="https://github.com/cacara82">
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fcacara82&countColor=%23263759" />
+  </a>
+  <a href="https://github.com/cacara82">
     <img src="https://badges.ws/badge/languages-en%20|%20es%20|%20cat-green?style=for-the-badge&labelColor=505050" />
   </a>
 </div>
