@@ -1,5 +1,3 @@
-&nbsp;
-
 <div align="center">
     <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&custom_title=cacara82%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github" alt="Stats Badge">
     <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=8&hide_values=true&theme=dark_github" height="195" alt="Languages Badge">
@@ -27,8 +25,6 @@ _Links point to the associated GitHub repositories, where applicable_
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fcacara82&countColor=%23263759" />
     <img src="https://badges.ws/badge/languages-en%20|%20es%20|%20cat-green?style=for-the-badge&labelColor=505050" />
 </div>
-
-&nbsp;
 
 <!--
 **cacara82/cacara82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
