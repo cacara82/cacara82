@@ -1,10 +1,8 @@
 &nbsp;
 
 <div align="center">
-    <a href="https://github.com/cacara82?tab=repositories" style="text-decoration: none;">
-        <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&custom_title=cacara82%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github" alt="Stats Badge">
-        <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=8&hide_values=true&theme=dark_github" height="195" alt="Languages Badge">
-    </a>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&custom_title=cacara82%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github" alt="Stats Badge">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=8&hide_values=true&theme=dark_github" height="195" alt="Languages Badge">
 </div>
 
 &nbsp;
@@ -26,10 +24,8 @@ _Links point to the associated GitHub repositories, where applicable_
 &nbsp;
 
 <div align="center">
-  <a href="https://github.com/cacara82" style="text-decoration: none;">
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fcacara82&countColor=%23263759" />
     <img src="https://badges.ws/badge/languages-en%20|%20es%20|%20cat-green?style=for-the-badge&labelColor=505050" />
-  </a>
 </div>
 
 &nbsp;
