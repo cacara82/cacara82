@@ -1,8 +1,10 @@
 &nbsp;
 
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&custom_title=cacara82%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github" alt="Stats Badge">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=8&hide_values=true&theme=dark_github" height="195" alt="Languages Badge">
+    <a href="https://github.com/cacara82?tab=repositories">
+        <img height="180em" src="https://github-stats-extended.vercel.app/api?username=cacara82&custom_title=cacara82%27s%20GitHub%20Stats&include_all_commits=true&theme=dark_github" alt="Stats Badge">
+        <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=cacara82&layout=compact&langs_count=8&hide_values=true&theme=dark_github" height="195" alt="Languages Badge">
+    </a>
 </div>
 
 &nbsp;
@@ -13,8 +15,21 @@
 
 &nbsp;
 
+## Projects & Work
+
+- **_[Classify Chagas](https://github.com/UBIOESGD/classify-chagas)_** · _Web application_ · PHP, JavaScript
+- **_[Innovate Pro-Bono](https://github.com/cacara82/innovate-pro-bono)_** · _Static web_ · React (TypeScript) + Vite
+- **_[ChagasLAMP-2](https://www.isglobal.org/en/-/chagaslamp-2-lamp-test-congenital-chagas-disease)_** · _Data Management_ · R & Rmd Scripting
+
+_Links point to the associated GitHub repositories, where applicable_
+
+&nbsp;
+
 <div align="center">
-  <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fcacara82"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fcacara82&countColor=%23263759" /></a>
+  <a href="https://github.com/cacara82">
+    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fcacara82&countColor=%23263759" />
+    <img src="https://badges.ws/badge/languages-en%20|%20es%20|%20cat-green?style=for-the-badge&labelColor=505050" />
+  </a>
 </div>
 
 &nbsp;
